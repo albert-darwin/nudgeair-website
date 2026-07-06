@@ -3,74 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NudgeAir | The Future of Flight</title>
+    <!-- 1. OPTIMIZED SEO BROWSER TAB TITLE -->
+    <title>Nudge Air | Atmospheric Architectures</title>
     <style>
-        /* 1. RESET & TECH INTERFACE DESIGN */
+        /* 2. AEROSPACE CORE STYLING & RESET */
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
         }
 
         body, html {
             width: 100%;
             height: 100%;
-            background-color: #0A0A0C; /* Deep aerospace midnight black */
+            background-color: #EBF1F5; /* Airy pale sky-blue fallback while image loads */
+            
+            /* DYNAMIC FULL-SCREEN ASSET CONFIGURATION */
+            background-image: url('sky-background.jpg');
+            background-size: cover;          /* Mathematically scales without distortion */
+            background-position: center center; /* Anchors beautifully on Mobile/Tablet */
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            overflow: hidden;
+            overflow: hidden; /* Enforces zero scrolling, single-screen framing */
             display: flex;
             justify-content: center;
             align-items: center;
         }
 
-        /* 2. DYNAMIC CONTENT CONTAINER */
-        .container {
+        /* 3. LAYOUT ENGINE (Absolute Geometric Centering & Contrast Shielding) */
+        .wrapper {
             width: 100%;
-            padding: 0 40px;
+            max-width: 900px;
+            padding: 40px 24px;
             display: flex;
-            justify-content: center;
+            flex-direction: column;
             align-items: center;
             text-align: center;
-        }
-
-        /* 3. FLUID TYPOGRAPHY ENGINE (Tesla/Archer style spacing) */
-        h1 {
-            color: #FFFFFF;
-            font-weight: 300; /* Clean, premium light weight */
-            letter-spacing: -0.03em; /* Tight high-tech tracking */
-            line-height: 1.1;
             
-            /* Fluid sizing: Scales dynamically between 32px on mobile and 80px on desktop */
-            font-size: clamp(2rem, 6vw + 0.5rem, 5rem); 
-            
-            /* Subtle premium glow overlay */
-            text-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+            /* Invisible glass backdrop filter to guarantee text readability over bright cloud spots */
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 20px 50px rgba(30, 34, 41, 0.05);
         }
 
-        /* 4. DEVICE BREAKPOINTS & ASPECT RATIO TESTING RULES */
-        /* Desktop & Large Workstations */
-        @media (min-width: 1025px) {
-            .container { max-width: 1200px; }
+        /* 4. STYLIZED BRAND IDENTITY (Deep Space Blue Core) */
+        .brand-logo {
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.45em; /* Wide, tech-signature tracking */
+            color: #1E2229;        /* Sophisticated deep dark slate instead of harsh black */
+            margin-bottom: clamp(30px, 5vh, 50px);
+            padding-left: 0.45em;  /* Balancing out the trailing letter-spacing edge */
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+            border-bottom: 1px solid rgba(30, 34, 41, 0.1);
+            padding-bottom: 16px;
         }
 
-        /* Tablets & iPads (Portrait/Landscape) */
-        @media (max-width: 1024px) and (min-width: 768px) {
-            .container { padding: 0 60px; }
-            h1 { letter-spacing: -0.02em; }
+        /* 5. FLUID MASTER TAGLINE */
+        .tagline {
+            font-weight: 200; /* Minimalist luxury aesthetic weight */
+            line-height: 1.25;
+            letter-spacing: -0.02em;
+            color: #16191E;   /* Highly legible, rich contrast slate */
+            max-width: 800px;
+            margin-bottom: clamp(24px, 4vh, 36px);
+            font-size: clamp(1.6rem, 4vw + 0.5rem, 3.4rem);
         }
 
-        /* Mobile Devices (iPhones/Androids) */
-        @media (max-width: 767px) {
-            .container { padding: 0 24px; }
-            h1 { font-weight: 400; } /* Slightly heavier weight for readability on small glass */
+        /* 6. STEALTH OPERATIONAL FRAMEWORK SUBTEXT */
+        .status-text {
+            font-size: clamp(0.85rem, 1.8vw, 1.05rem);
+            font-weight: 400;
+            color: rgba(30, 34, 41, 0.65); /* Softened dark subtext */
+            letter-spacing: 0.02em;
+            max-width: 600px;
+            line-height: 1.5;
+            margin-bottom: clamp(40px, 6vh, 60px);
+            white-space: pre-wrap; /* Forces the browser to natively respect traditional spacing */
+        }
+
+        /* 7. CLARIFYING INQUIRY FRAMEWORK TEXT */
+        .inquiry-label {
+            font-size: 0.85rem;
+            font-weight: 400;
+            color: rgba(30, 34, 41, 0.55);
+            letter-spacing: 0.05em;
+            margin-bottom: 12px;
+        }
+
+        /* 8. HIGH-CREDIBILITY EXPLICIT EMAIL LINK */
+        .explicit-link {
+            color: #1E2229;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            text-decoration: none;
+            border-bottom: 2px solid rgba(30, 34, 41, 0.2);
+            padding-bottom: 4px;
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .explicit-link:hover {
+            border-color: #1E2229;
+            color: #000000;
+            text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>Hello, World!</h1>
+    <div class="wrapper">
+        <!-- Brand Signature -->
+        <div class="brand-logo">Nudge Air</div>
+
+        <!-- Master Corporate Vision -->
+        <h1 class="tagline">Precision Atmospheric Power And Balanced Air Innovation</h1>
+
+        <!-- Stealth Closed R&D Metric (Embodying double spaces after periods) -->
+        <p class="status-text">Currently in closed R&D and patent prosecution.  Operational access is restricted to verified institutional partners.</p>
+
+        <!-- Clarifying Intent Frame -->
+        <div class="inquiry-label">For investment and partnership inquiries:</div>
+
+        <!-- Dynamic Explicit Mail Routing Link -->
+        <a href="mailto:partners@://nudgeair.com" class="explicit-link">
+            partners@nudgeair.com
+        </a>
     </div>
 
 </body>
