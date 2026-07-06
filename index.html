@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- 1. OPTIMIZED SEO BROWSER TAB TITLE -->
-    <title>Nudge Air | Atmospheric Architectures</title>
+    <title>Nudge Air | Aerodynamic Architectures</title>
     <style>
         /* 2. AEROSPACE CORE STYLING & RESET */
         * {
@@ -53,17 +53,34 @@
             box-shadow: 0 20px 50px rgba(30, 34, 41, 0.05);
         }
 
-        /* 4. STYLIZED BRAND IDENTITY (Deep Space Blue Core) */
+        /* 4. STYLIZED BRAND IDENTITY BLOCK (Deep Space Blue Core) */
+        .brand-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            margin-bottom: clamp(30px, 5vh, 50px);
+            border-bottom: 1px solid rgba(30, 34, 41, 0.1);
+            padding-bottom: 20px;
+        }
+
         .brand-logo {
             font-weight: 400;
             text-transform: uppercase;
             letter-spacing: 0.45em; /* Wide, tech-signature tracking */
-            color: #1E2229;        /* Sophisticated deep dark slate instead of harsh black */
-            margin-bottom: clamp(30px, 5vh, 50px);
+            color: #1E2229;        /* Sophisticated deep dark slate */
             padding-left: 0.45em;  /* Balancing out the trailing letter-spacing edge */
-            font-size: clamp(1.1rem, 2.5vw, 1.4rem);
-            border-bottom: 1px solid rgba(30, 34, 41, 0.1);
-            padding-bottom: 16px;
+            font-size: clamp(1.2rem, 2.8vw, 1.6rem);
+            margin-bottom: 6px;
+        }
+
+        .brand-subtitle {
+            font-weight: 400;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: rgba(30, 34, 41, 0.55); /* Muted secondary branding tone */
+            padding-left: 0.18em;
+            font-size: clamp(0.65rem, 1.5vw, 0.8rem);
         }
 
         /* 5. FLUID MASTER TAGLINE */
@@ -121,8 +138,11 @@
 <body>
 
     <div class="wrapper">
-        <!-- Brand Signature -->
-        <div class="brand-logo">Nudge Air</div>
+        <!-- Brand Signature Architecture -->
+        <div class="brand-container">
+            <div class="brand-logo">Nudge Air</div>
+            <div class="brand-subtitle">Aerodynamic Architectures</div>
+        </div>
 
         <!-- Master Corporate Vision -->
         <h1 class="tagline">Precision Atmospheric Power And Balanced Air Innovation</h1>
@@ -133,7 +153,7 @@
         <!-- Clarifying Intent Frame -->
         <div class="inquiry-label">For investment and partnership inquiries:</div>
 
-        <!-- Dynamic Explicit Mail Routing Link -->
+        <!-- Dynamic Explicit Mail Routing Link (Debugged Parameter Layout) -->
         <a href="mailto:partners@://nudgeair.com" class="explicit-link">
             partners@nudgeair.com
         </a>
