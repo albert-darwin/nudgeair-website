@@ -32,6 +32,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            position: relative; /* Allows the footer to absolute-anchor at the bottom */
         }
 
         /* 3. LAYOUT ENGINE (Absolute Geometric Centering & Contrast Shielding) */
@@ -133,6 +134,20 @@
             color: #000000;
             text-shadow: 0 2px 10px rgba(255, 255, 255, 0.8);
         }
+
+        /* 9. MINIMALIST BESPOKE FOOTER (Optimized for Dark / Shadowed Backdrops) */
+        .site-footer {
+            position: absolute;
+            bottom: 24px;
+            width: 100%;
+            text-align: center;
+            font-size: 0.75rem;
+            font-weight: 400;
+            color: rgba(255, 255, 255, 0.65); /* Luminous soft white for dark tree/shadow zones */
+            letter-spacing: 0.08em;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5); /* Protective shadow barrier for readability */
+            pointer-events: none; /* Prevents overlapping interactions with background grid */
+        }
     </style>
 </head>
 <body>
@@ -158,6 +173,11 @@
             partners@nudgeair.com
         </a>
     </div>
+
+    <!-- Minimalist Corporate Footer Signature -->
+    <footer class="site-footer">
+        &copy; 2026 Nudge Air Inc. All rights reserved.
+    </footer>
 
 </body>
 </html>
